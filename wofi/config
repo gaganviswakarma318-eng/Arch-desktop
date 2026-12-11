@@ -1,0 +1,11 @@
+# Wofi Application Launcher Configuration
+# Note: ~/.config/hypr/scripts/wofi-launcher.py invokes wofi in --dmenu mode
+# while inheriting dimensions, positioning, icons, and styling from here.
+
+show=drun
+width=600
+height=420
+location=center
+allow_images=true
+insensitive=true
+prompt=Search applications...

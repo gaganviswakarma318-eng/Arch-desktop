@@ -1,0 +1,41 @@
+{
+  "launcher": {
+    "enabled": true,
+    "name": "Applications",
+    "icon": "view-app-grid-symbolic"
+  },
+  "pinnedApps": [
+    "ai.storyteller.artcraft-launcher.desktop",
+    "chromium.desktop",
+    "chatgpt.desktop",
+    "chrome-blgdilankhbcpipclgpdndahbehalgkh-Default.desktop"
+  ],
+  "showRunningUnpinned": true,
+  "appearance": {
+    "iconSize": 44,
+    "magnificationScale": 1.42,
+    "magnificationRadius": 155,
+    "iconSpacing": 16,
+    "dockPaddingX": 20,
+    "dockPaddingY": 10,
+    "bottomMargin": 10,
+    "cornerRadius": 22,
+    "backgroundColor": "#7018202b",
+    "borderColor": "#8096a8c6",
+    "highlightColor": "#4896a8c6",
+    "indicatorColor": "#b8c8de",
+    "activeIndicatorColor": "#e0e9f4",
+    "tooltipBackground": "#b8141822",
+    "tooltipBorder": "#7096a8c6"
+  },
+  "behavior": {
+    "reserveSpace": true,
+    "autoHide": false,
+    "smartHide": false,
+    "hideWhenFullscreen": false,
+    "hotspotHeight": 6,
+    "hideDelayMs": 380,
+    "revealDurationMs": 280,
+    "magnifyDurationMs": 165
+  }
+}

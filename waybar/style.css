@@ -1,0 +1,153 @@
+/* ============================================================================
+ * Waybar Stylesheet — Dark Slate Glass
+ * ============================================================================ */
+
+* {
+  font-family: "JetBrainsMono Nerd Font", "Font Awesome 7 Free", sans-serif;
+  font-size: 11.5px;
+  font-weight: 500;
+  min-height: 0;
+  border: none;
+  border-radius: 0;
+}
+
+/* Bar container */
+window#waybar {
+  background: none;
+  color: #d8dee9;
+}
+
+/* Numberless workspace indicators */
+#workspaces {
+  margin: 3px 4px 3px 12px;
+  padding: 2.5px 4px;
+  background: rgba(20, 25, 36, 0.62);
+  background-image: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.09),
+    rgba(255, 255, 255, 0.015) 42%,
+    rgba(10, 13, 20, 0.08)
+  );
+  border-bottom: 1px solid rgba(210, 224, 245, 0.18);
+  border: none;
+  border-radius: 10px;
+}
+
+#workspaces button {
+  min-width: 7px;
+  /* min-height: 0px; */
+  padding: 0;
+  margin: 2px;
+  background: rgba(255, 255, 255, 0.32);
+  color: transparent;
+  font-size: 0;
+  border: none;
+  border-radius: 5px;
+  transition: all 0.2s ease;
+}
+
+#workspaces button:hover {
+  background: #b7c7df;
+}
+
+#workspaces button.active {
+  min-width: 28px;
+  background: #96a8c6;
+}
+
+#workspaces button.urgent {
+  background: #d06b74;
+  color: #101217;
+}
+
+/* Focused window title */
+#window {
+  padding: 0 10px;
+  color: #8f99ad;
+  font-size: 11px;
+}
+
+/* Center pills */
+#mpris,
+#clock {
+  margin: 3px 2px;
+  padding: 0 12px;
+  background: rgba(30, 34, 43, 0.34);
+  color: #e4e8f0;
+  border: 1px solid rgba(220, 232, 250, 0.17);
+  border-radius: 999px;
+}
+
+#mpris {
+  color: #b7c4da;
+}
+
+#mpris.paused {
+  color: #7b8496;
+}
+
+/* Right status pills */
+#tray,
+#network,
+#pulseaudio,
+#custom-mic,
+#custom-backlight,
+#battery {
+  margin: 3px 2px;
+  padding: 0 8px;
+  background: rgba(30, 34, 43, 0.3);
+  color: #cfd6e4;
+  border: 1px solid rgba(220, 232, 250, 0.14);
+  border-radius: 999px;
+}
+
+#battery {
+  margin-right: 14px;
+}
+
+/* Module states */
+#battery.warning {
+  color: #e5c07b;
+}
+
+#battery.critical {
+  color: #e06c75;
+}
+
+#network.disconnected,
+#pulseaudio.muted {
+  color: #7b8496;
+}
+
+#custom-mic.muted {
+  color: #e06c75;
+  border-color: rgba(224, 108, 117, 0.35);
+  background: rgba(45, 22, 27, 0.62);
+}
+
+#custom-backlight.dimmed {
+  color: #8ab4f8;
+  border-color: rgba(138, 180, 248, 0.35);
+  background: rgba(24, 32, 48, 0.62);
+}
+
+#custom-backlight.warm {
+  color: #e5c07b;
+  border-color: rgba(229, 192, 123, 0.35);
+  background: rgba(42, 34, 22, 0.62);
+}
+
+#custom-backlight.dimmed.warm {
+  color: #d19a66;
+  border-color: rgba(209, 154, 102, 0.38);
+  background: rgba(40, 29, 25, 0.65);
+}
+
+/* Tooltips */
+tooltip {
+  background: rgba(18, 21, 28, 0.78);
+  color: #e4e8f0;
+  border: 1px solid rgba(180, 198, 225, 0.24);
+  border-radius: 10px;
+  padding: 6px 10px;
+}

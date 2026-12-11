@@ -1,0 +1,113 @@
+// ============================================================================
+// Waybar Configuration — Mac-style Top Glass Panel
+// ============================================================================
+{
+  "layer": "top",
+  "position": "top",
+  "height": 30,
+  "margin-top": 0,
+  "margin-left": 0,
+  "margin-right": 0,
+  "margin-bottom": 0,
+  "spacing": 4,
+  "start_hidden": false,
+
+  // Bar layout
+  "modules-left": ["hyprland/workspaces", "hyprland/window"],
+  "modules-center": ["mpris", "clock"],
+  "modules-right": [
+    "tray",
+    "network",
+    "pulseaudio",
+    "custom/mic",
+    "custom/backlight",
+    "battery",
+  ],
+
+  // Left: Workspaces & active window title
+  "hyprland/workspaces": {
+    "format": "",
+    "on-click": "activate",
+    "sort-by-number": true,
+    "all-outputs": true,
+  },
+
+  "hyprland/window": {
+    "format": "{}",
+    "max-length": 36,
+    "separate-outputs": true,
+  },
+
+  // Center: Media player & clock
+  "mpris": {
+    "format": "{player_icon}  {title}",
+    "format-paused": "{status_icon}  {title}",
+    "max-length": 30,
+    "player-icons": {
+      "default": "󰎈",
+    },
+    "status-icons": {
+      "paused": "󰏤",
+    },
+    "on-click": "playerctl play-pause",
+    "on-scroll-up": "playerctl next",
+    "on-scroll-down": "playerctl previous",
+  },
+
+  "clock": {
+    "format": "{:%a %d %b · %H:%M}",
+    "tooltip-format": "<tt><big>{calendar}</big></tt>",
+    "interval": 30,
+  },
+
+  // Right: System tray, network, audio, mic, brightness, battery
+  "tray": {
+    "icon-size": 14,
+    "spacing": 8,
+  },
+
+  "network": {
+    "format-wifi": "󰤨  {signalStrength}%",
+    "format-ethernet": "󰈀  Eth",
+    "format-disconnected": "󰤭  Off",
+    "tooltip-format": "{essid} ({ipaddr})",
+  },
+
+  "pulseaudio": {
+    "format": "󰕾  {volume}%",
+    "format-muted": "󰖁  Mute",
+    "on-click": "pavucontrol",
+    "on-scroll-up": "wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+",
+    "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-",
+  },
+
+  "custom/mic": {
+    "exec": "bash ~/.config/hypr/scripts/mic-mute.sh --status",
+    "return-type": "json",
+    "interval": 2,
+    "signal": 10,
+    "on-click": "bash ~/.config/hypr/scripts/mic-mute.sh",
+  },
+
+  "custom/backlight": {
+    "exec": "bash ~/.config/hypr/scripts/brightness.sh --status",
+    "return-type": "json",
+    "interval": 5,
+    "signal": 11,
+    "on-click": "bash ~/.config/hypr/scripts/brightness.sh toggle-dim",
+    "on-click-right": "bash ~/.config/hypr/scripts/brightness.sh toggle-warm",
+    "on-click-middle": "bash ~/.config/hypr/scripts/brightness.sh reset",
+    "on-scroll-up": "bash ~/.config/hypr/scripts/brightness.sh up",
+    "on-scroll-down": "bash ~/.config/hypr/scripts/brightness.sh down",
+  },
+
+  "battery": {
+    "format": "󰁹  {capacity}%",
+    "format-charging": "󰂄  {capacity}%",
+    "states": {
+      "warning": 30,
+      "critical": 15,
+    },
+    "tooltip-format": "{timeTo}",
+  },
+}

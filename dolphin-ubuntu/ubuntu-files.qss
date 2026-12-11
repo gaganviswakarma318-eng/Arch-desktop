@@ -1,0 +1,327 @@
+/* ============================================================================
+ * Ubuntu Files (GNOME Nautilus / Yaru Dark) Theme for KDE Dolphin
+ * ============================================================================ */
+
+* {
+    selection-background-color: #50627A;
+    selection-color: #FFFFFF;
+}
+
+QMainWindow, DolphinMainWindow, QDialog {
+    background-color: rgba(24, 29, 39, 246);
+    color: #F2F2F2;
+}
+
+QWidget {
+    color: #F2F2F2;
+}
+
+QMainWindow::separator {
+    background-color: rgba(205, 220, 241, 42);
+    width: 1px;
+    height: 1px;
+}
+
+/* --- Header / Top Toolbar --- */
+QToolBar#mainToolBar {
+    background-color: rgba(39, 47, 62, 226);
+    border: none;
+    border-bottom: 1px solid rgba(220, 232, 250, 58);
+    padding: 6px 10px;
+    spacing: 4px;
+}
+
+QToolBar#mainToolBar QToolButton {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 6px;
+    margin: 0px 1px;
+    min-width: 20px;
+    min-height: 20px;
+    color: #F2F2F2;
+}
+
+QToolBar#mainToolBar QToolButton:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+QToolBar#mainToolBar QToolButton:pressed,
+QToolBar#mainToolBar QToolButton:checked {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+QToolBar#mainToolBar QToolButton:disabled {
+    color: #666666;
+}
+
+QToolBar#mainToolBar QToolButton::menu-indicator {
+    image: none;
+    width: 0px;
+}
+
+/* --- Centered Location / Path Bar --- */
+DolphinUrlNavigator, KUrlNavigator {
+    background-color: rgba(31, 38, 51, 238);
+    border: 1px solid rgba(190, 210, 239, 72);
+    border-radius: 8px;
+    padding: 2px 8px;
+    min-height: 28px;
+    max-height: 32px;
+    min-width: 180px;
+}
+
+DolphinUrlNavigator QToolButton, KUrlNavigator QToolButton,
+DolphinUrlNavigator QPushButton, KUrlNavigator QPushButton {
+    background-color: transparent;
+    border: none;
+    border-radius: 6px;
+    padding: 3px 7px;
+    color: #F2F2F2;
+    font-weight: 500;
+}
+
+DolphinUrlNavigator QToolButton:hover, KUrlNavigator QToolButton:hover,
+DolphinUrlNavigator QPushButton:hover, KUrlNavigator QPushButton:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+DolphinUrlNavigator QLineEdit, KUrlNavigator QLineEdit {
+    background-color: #1E1E1E;
+    border: 1px solid #8FAFCF;
+    border-radius: 6px;
+    padding: 2px 8px;
+    color: #F2F2F2;
+    selection-background-color: #50627A;
+    selection-color: #FFFFFF;
+}
+
+/* --- Left Sidebar (PlacesPanel) --- */
+QDockWidget#placesDock {
+    background-color: rgba(31, 37, 49, 238);
+    border: none;
+    border-right: 1px solid rgba(220, 232, 250, 48);
+    min-width: 235px;
+    max-width: 280px;
+    padding: 10px 8px;
+}
+
+QDockWidget#placesDock::title {
+    height: 0px;
+    padding: 0px;
+    margin: 0px;
+}
+
+PlacesPanel {
+    background-color: rgba(31, 37, 49, 238);
+    border: none;
+    padding: 10px 10px;
+    color: #EDEDED;
+    selection-background-color: rgba(80, 98, 122, 220);
+    selection-color: #FFFFFF;
+}
+
+PlacesPanel QWidget {
+    background-color: rgba(31, 37, 49, 238);
+    border: none;
+    color: #EDEDED;
+    selection-background-color: rgba(80, 98, 122, 220);
+    selection-color: #FFFFFF;
+}
+
+QProgressBar {
+    background-color: #444444;
+    border: none;
+    border-radius: 2px;
+    max-height: 3px;
+}
+
+QProgressBar::chunk {
+    background-color: #8FAFCF;
+    border-radius: 2px;
+}
+
+/* --- Main File Area --- */
+DolphinViewContainer, DolphinView, DolphinView QWidget {
+    background-color: rgba(19, 24, 33, 248);
+    border: none;
+    color: #F2F2F2;
+    selection-background-color: rgba(80, 98, 122, 225);
+    selection-color: #FFFFFF;
+}
+
+DolphinTabPageSplitter::handle {
+    background-color: #363636;
+    width: 1px;
+    height: 1px;
+}
+
+/* --- Tab Bar (when 2+ tabs open) --- */
+DolphinTabBar, QTabBar {
+    background-color: rgba(34, 41, 54, 236);
+    border: none;
+    border-bottom: 1px solid #353535;
+}
+
+DolphinTabBar::tab, QTabBar::tab {
+    background-color: rgba(34, 41, 54, 236);
+    color: #A8A8A8;
+    border: none;
+    border-right: 1px solid #343434;
+    padding: 7px 14px;
+    min-height: 22px;
+}
+
+DolphinTabBar::tab:selected, QTabBar::tab:selected {
+    background-color: rgba(19, 24, 33, 248);
+    color: #FFFFFF;
+    font-weight: 600;
+    border-bottom: 2px solid #8FAFCF;
+}
+
+DolphinTabBar::tab:hover:!selected, QTabBar::tab:hover:!selected {
+    background-color: #2F2F2F;
+    color: #E0E0E0;
+}
+
+/* --- Search & Filter Bars --- */
+DolphinSearchBox, FilterBar {
+    background-color: #242424;
+    border: none;
+    border-bottom: 1px solid #353535;
+    padding: 4px 10px;
+}
+
+DolphinSearchBox QLineEdit, FilterBar QLineEdit, QLineEdit {
+    background-color: #1E1E1E;
+    border: 1px solid rgba(190, 210, 239, 72);
+    border-radius: 7px;
+    padding: 4px 10px;
+    color: #F2F2F2;
+}
+
+DolphinSearchBox QLineEdit:focus, FilterBar QLineEdit:focus, QLineEdit:focus {
+    border: 1px solid #8FAFCF;
+}
+
+/* --- Menus & Popups --- */
+QMenu {
+    background-color: rgba(31, 37, 49, 246);
+    border: 1px solid rgba(200, 218, 243, 76);
+    border-radius: 10px;
+    padding: 6px;
+    color: #F2F2F2;
+}
+
+QMenu::item {
+    padding: 6px 24px 6px 12px;
+    border-radius: 6px;
+}
+
+QMenu::item:selected {
+    background-color: rgba(80, 98, 122, 225);
+    color: #FFFFFF;
+}
+
+QMenu::separator {
+    height: 1px;
+    background-color: #3B3B3B;
+    margin: 4px 8px;
+}
+
+/* --- Buttons & Inputs in Dialogs --- */
+QPushButton {
+    background-color: rgba(52, 62, 80, 232);
+    border: 1px solid rgba(200, 218, 243, 74);
+    border-radius: 6px;
+    padding: 5px 12px;
+    color: #F2F2F2;
+}
+
+QPushButton:hover {
+    background-color: #424242;
+}
+
+QPushButton:pressed {
+    background-color: #2E2E2E;
+}
+
+QToolTip {
+    background-color: rgba(31, 37, 49, 246);
+    color: #F2F2F2;
+    border: 1px solid rgba(200, 218, 243, 76);
+    border-radius: 6px;
+    padding: 4px 8px;
+}
+
+/* --- Modern Thin Scrollbars --- */
+QScrollBar:vertical {
+    background: transparent;
+    width: 8px;
+    margin: 4px 2px 4px 2px;
+}
+
+QScrollBar::handle:vertical {
+    background: #525252;
+    min-height: 28px;
+    border-radius: 3px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #707070;
+}
+
+QScrollBar:horizontal {
+    background: transparent;
+    height: 8px;
+    margin: 2px 4px 2px 4px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #525252;
+    min-width: 28px;
+    border-radius: 3px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: #707070;
+}
+
+QScrollBar::add-line, QScrollBar::sub-line,
+QScrollBar::add-page, QScrollBar::sub-page {
+    background: none;
+    border: none;
+    height: 0px;
+    width: 0px;
+}
+
+/* --- Details View Header --- */
+QHeaderView::section {
+    background-color: rgba(34, 41, 54, 236);
+    color: #BDBDBD;
+    border: none;
+    border-bottom: 1px solid rgba(220, 232, 250, 50);
+    border-right: 1px solid rgba(220, 232, 250, 28);
+    padding: 5px 10px;
+    font-weight: 600;
+}
+
+QHeaderView::section:hover {
+    background-color: #2E2E2E;
+    color: #FFFFFF;
+}
+
+/* --- Status Bar --- */
+DolphinStatusBar, DolphinStatusBar QWidget, DolphinStatusBar QLabel, QStatusBar {
+    background-color: rgba(19, 24, 33, 248);
+    color: #9A9A9A;
+    border: none;
+    font-size: 9pt;
+    padding: 2px 6px;
+}
+
+KItemListContainer, QGraphicsView, QAbstractScrollArea, QAbstractItemView {
+    color: #F2F2F2;
+    selection-background-color: #50627A;
+    selection-color: #FFFFFF;
+}
