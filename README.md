@@ -129,22 +129,65 @@ review, or compare the live file with `./scripts/status.sh` and carefully copy
 only the specific change you want to keep. Preserve portable paths and do not
 copy local bookmarks, binary state, credentials, or personal paths into Git.
 
-Review the exact changes and check for sensitive data before staging:
+### Git identity for this repository
+
+Git records a name and email address on each commit. Configure them from inside
+this repository; `--local` keeps these values here and does not change your
+identity for other repositories:
 
 ```bash
-git status --short
-git diff
-git diff --cached
+cd ~/arch-desktop
+git config --local user.name "Gagan"
+git config --local user.email "gaganviswakarma318@gmail.com"
 ```
 
-Then commit and push:
+You can confirm the saved repository-local values with:
 
 ```bash
-git add .
-git diff --cached
-git commit -m "Update desktop configuration"
-git push origin main
+git config --local --get user.name
+git config --local --get user.email
 ```
+
+Use the name and email address you want shown in commit history. If you prefer
+not to publish your personal email, use a GitHub-provided private `noreply`
+address instead.
+
+### Save and publish an update
+
+1. Go to the repository and inspect which files changed:
+
+   ```bash
+   cd ~/arch-desktop
+   ./scripts/status.sh
+   git status --short
+   git diff
+   ```
+
+2. Check the changes for sensitive data before staging anything. Stage only
+   files you intend to publish; for example:
+
+   ```bash
+   git add hypr/modules/keybinds.lua
+   ```
+
+   To stage all changes after reviewing them, use `git add .` instead.
+
+3. Review exactly what is staged:
+
+   ```bash
+   git diff --cached
+   git status --short
+   ```
+
+4. Create a commit with a short description, then push it to GitHub:
+
+   ```bash
+   git commit -m "Update desktop configuration"
+   git push origin main
+   ```
+
+GitHub authentication may be requested if it is not already set up. Never put
+an access token or password directly in a Git command or commit.
 
 This repository currently has no reuse license. All rights remain with the
 respective copyright holders.
